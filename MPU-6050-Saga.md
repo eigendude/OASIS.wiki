@@ -22,3 +22,7 @@ Garrett
 ## Photo of MPU 6050 IMU and MMC5983MA magnetometer
 
 ![1000005779](https://github.com/user-attachments/assets/3ad2ee03-e017-4ce4-bf1e-d507264efafa)
+
+## Photo of just the IMU
+
+![PXL_20251227_065154703](https://github.com/user-attachments/assets/6eb926cd-92ad-4373-8c0b-7c718056e7d5)
